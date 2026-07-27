@@ -1,20 +1,26 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Hariharan N & Co
 
-# Run and deploy your AI Studio app
+Official website for Hariharan N & Co, Chartered Accountants.
 
-This contains everything you need to run your app locally.
+## Tech Stack
 
-View your app in AI Studio: https://ai.studio/apps/6afb2182-4d8a-4381-9ae5-d1b7d6c9e564
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
 
-## Run Locally
+## Features
 
-**Prerequisites:**  Node.js
+- Responsive Design
+- Professional CA Firm Website
+- Service Pages
+- Knowledge Center
+- Contact Form
+- WhatsApp Integration
+- SEO Optimized
+- Fast Performance
 
+## Developer
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Designed & Developed by Balaji R
+LinkedIn: https://www.linkedin.com/in/balajir0506/
