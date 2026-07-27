@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hariharan N & Co | Chartered Accountants in Chennai</title>
+    <link rel="preload" as="image" href="/img1.png" type="image/png">
+    <link rel="preload" as="image" href="/logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"></noscript>
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <style>
+      #initial-loader {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #ffffff;
+        z-index: 9999;
+        flex-direction: column;
+      }
+      .loader-logo {
+        height: 80px;
+        width: auto;
+        margin-bottom: 24px;
+        animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.5; }
+      }
+      .loader-spinner {
+        width: 40px;
+        height: 40px;
+        border: 3px solid rgba(0, 0, 0, 0.1);
+        border-radius: 50%;
+        border-top-color: #0f172a; /* navy-900 equivalent */
+        animation: spin 1s ease-in-out infinite;
+      }
+      @keyframes spin {
+        to { transform: rotate(360deg); }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div id="initial-loader">
+        <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 24px;">
+          <img src="/ca-logo.svg" alt="Hariharan N & Co Logo" class="loader-logo" />
+          <div style="display: flex; flex-direction: column; justify-content: center; text-align: left;">
+            <span style="color: #0F172A; font-family: 'Playfair Display', serif; font-size: 24px; font-weight: bold; line-height: 1.2;">Hariharan N & Co</span>
+            <span style="color: #475569; font-family: 'Inter', sans-serif; font-size: 13px; font-weight: 500; letter-spacing: 0.05em;">Chartered Accountants</span>
+          </div>
+        </div>
+        <div class="loader-spinner"></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+[
+  {
+    "month": "July 2026",
+    "dates": [
+      { "day": "07", "category": "TDS Due Dates", "description": "Due date for deposit of Tax deducted/collected for the month of June." },
+      { "day": "11", "category": "GST Due Dates", "description": "GSTR-1 for the month of June (for taxpayers having turnover > 5 Cr or opted out of QRMP)." },
+      { "day": "20", "category": "GST Due Dates", "description": "GSTR-3B for the month of June." },
+      { "day": "31", "category": "Income Tax Due Dates", "description": "Filing of Income Tax Return for non-audit cases for FY 2025-26." },
+      { "day": "31", "category": "TDS Due Dates", "description": "Quarterly TDS/TCS statement for April-June quarter." }
+    ]
+  },
+  {
+    "month": "August 2026",
+    "dates": [
+      { "day": "07", "category": "TDS Due Dates", "description": "Due date for deposit of Tax deducted/collected for the month of July." },
+      { "day": "11", "category": "GST Due Dates", "description": "GSTR-1 for the month of July." },
+      { "day": "20", "category": "GST Due Dates", "description": "GSTR-3B for the month of July." },
+      { "day": "30", "category": "ROC Due Dates", "description": "Filing of ADT-1 for auditor appointment." }
+    ]
+  }
+]
