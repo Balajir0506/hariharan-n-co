@@ -145,10 +145,11 @@ export function Contact() {
                   <div>
                     <h4 className="font-semibold text-navy-900 mb-1">Working Hours</h4>
                     <p className="text-slate-600 text-sm leading-relaxed">
-                      Monday - Friday: 9:00 AM - 6:00 PM<br />
-                      Saturday: 9:00 AM - 2:00 PM
+                      Monday - Friday: 9:30 AM - 5:30 PM<br />
+                      Saturday: 9:30 AM - 1:30 PM
                     </p>
-                  </div>
+                  </div>  
+
                 </div>
               </div>
             </motion.div>
